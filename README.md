@@ -50,6 +50,21 @@ It combines a futuristic **Tauri 2 + React** interface and animated **2D Energy 
 
 ---
 
+## Tech Stack
+
+<div align="center">
+
+| Frontend & Desktop | Backend & Data | AI & Automation |
+| :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tauri/tauri-original.svg" width="36" height="36" alt="Tauri 2" /><br/><sub>**Tauri 2**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="36" height="36" alt="Python" /><br/><sub>**Python 3.12+**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" width="36" height="36" alt="Playwright" /><br/><sub>**Playwright**</sub> |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="36" height="36" alt="Rust" /><br/><sub>**Rust**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="36" height="36" alt="FastAPI" /><br/><sub>**FastAPI**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="36" height="36" alt="Pytest" /><br/><sub>**Pytest**</sub> |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="36" height="36" alt="React" /><br/><sub>**React 18**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="36" height="36" alt="SQLite" /><br/><sub>**SQLite**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openapi/openapi-original.svg" width="36" height="36" alt="OpenRouter" /><br/><sub>**OpenRouter API**</sub> |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" /><br/><sub>**TypeScript**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" /><br/><sub>**Tailwind CSS**</sub> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="36" height="36" alt="Vite" /><br/><sub>**Vite**</sub> |
+
+</div>
+
+---
+
 ## Architecture & Execution Flow
 
 ```mermaid
