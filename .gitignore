@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+*.exe
+
+# Data & Secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+.nova-test-workspace/

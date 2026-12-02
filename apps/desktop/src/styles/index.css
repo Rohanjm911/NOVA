@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nova-bg-deep: #050814;
+  --nova-bg-midnight: #090f20;
+  --nova-bg-graphite: #0e162b;
+  --nova-bg-elevated: #141f3a;
+  --nova-border: rgba(56, 189, 248, 0.14);
+  --nova-border-strong: rgba(56, 189, 248, 0.32);
+  --nova-accent-cyan: #38bdf8;
+  --nova-accent-blue: #3b82f6;
+  --nova-accent-violet: #8b5cf6;
+  --nova-status-green: #10b981;
+  --nova-status-amber: #f59e0b;
+  --nova-status-red: #f43f5e;
+  --nova-text-primary: #f1f5f9;
+  --nova-text-secondary: #94a3b8;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--nova-bg-deep);
+    color: var(--nova-text-primary);
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid rgba(56, 189, 248, 0.7);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.18);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.38);
+}
