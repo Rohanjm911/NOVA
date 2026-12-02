@@ -30,6 +30,26 @@ It combines a futuristic **Tauri 2 + React** interface and animated **2D Energy 
 
 ---
 
+## Screenshots
+
+<div align="center">
+
+| Home & Quick Action Center | Assistant Chat & Energy ORB |
+| :---: | :---: |
+| ![NOVA Home](docs/screenshots/home.png) | ![NOVA Assistant](docs/screenshots/assistant.png) |
+
+| Task Engine & Lifecycle | Verification & Testing Suite |
+| :---: | :---: |
+| ![NOVA Tasks](docs/screenshots/tasks.png) | ![NOVA Testing](docs/screenshots/testing.png) |
+
+| Settings & AI Configuration |
+| :---: |
+| ![NOVA Settings](docs/screenshots/settings.png) |
+
+</div>
+
+---
+
 ## Architecture & Execution Flow
 
 ```mermaid
